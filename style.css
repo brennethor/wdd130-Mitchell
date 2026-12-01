@@ -1,0 +1,44 @@
+body {
+    background-color:#ffffff;
+}
+
+header {
+    display: grid;
+    background-color:#0B1D3A;
+    grid-template-columns: 1fr 5fr 2fr;
+
+}
+#logo {
+    size: 20%;
+    height: 100px;
+    width: 200px
+}
+
+.header_image{
+    
+    grid-column: 1/2;
+    ;
+    
+    
+}
+
+#header_nav {
+    grid-column: 3/4;
+}
+
+
+#first_section{
+    size: 100%;
+   display: grid;
+  place-items: center;
+  margin: 0 auto;
+  border-color: black 2px solid;
+  
+}
+
+#action_img {
+    height: 150px;
+    width: 600px;
+    margin: 0 auto;
+ 
+}
