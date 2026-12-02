@@ -2,6 +2,7 @@ body {
     background-color:#ffffff;
 }
 
+
 header {
     display: grid;
     background-color:#0B1D3A;
@@ -30,9 +31,8 @@ header {
 #first_section{
     size: 100%;
    display: grid;
-  place-items: center;
-  margin: 0 auto;
-  border-color: black 2px solid;
+    align-content: center;
+    grid-template-rows: 1fr 1fr;
   
 }
 
@@ -40,5 +40,60 @@ header {
     height: 150px;
     width: 600px;
     margin: 0 auto;
+    grid-row: 1/2;
  
+}
+
+#action_text {
+    grid-row: 2/3;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#second_section{
+   display: grid;
+    align-content: center;
+    grid-template-columns: 1fr 3fr 1fr 3fr 1fr;
+    margin: 0 auto;
+    
+    
+    
+  
+}
+
+#second_image{
+    grid-column: 2/3;
+    width: 500px;
+    height: 400px
+}
+
+#second_text{
+    grid-column:4/5;
+    width:500px;
+    height: 400px
+}
+
+#third_section{
+    display: grid;
+    align-content: center;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 3fr .5fr 3fr 1fr;
+    margin: 0 auto;
+}
+
+#third_title {
+    grid-row: 1/2;
+    grid-column: 1/6;
+    margin:0 auto;
+}
+#third_talent-reels{
+    grid-row:2/3;
+    grid-column: 2/3
+}
+
+
+footer {
+
+    background-color:#0B1D3A;
+    color: #D98A2B;
 }
