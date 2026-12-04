@@ -6,8 +6,12 @@ body {
 header {
     display: grid;
     background-color:#0B1D3A;
-    grid-template-columns: 1fr 5fr 2fr;
+    grid-template-columns: 1fr 2fr 2fr;
 
+}
+nav {
+    color: #D98A2B;
+    font-size: 200%;
 }
 #logo {
     size: 20%;
@@ -33,6 +37,7 @@ header {
    display: grid;
     align-content: center;
     grid-template-rows: 1fr 1fr;
+    background: #0E7C86;
   
 }
 
@@ -55,6 +60,7 @@ header {
     align-content: center;
     grid-template-columns: 1fr 3fr 1fr 3fr 1fr;
     margin: 0 auto;
+    background: #0E7C86;
     
     
     
@@ -76,9 +82,10 @@ header {
 #third_section{
     display: grid;
     align-content: center;
-    grid-template-rows: 1fr 1fr;
+    grid-template-rows: .5fr 1fr;
     grid-template-columns: 1fr 3fr .5fr 3fr 1fr;
     margin: 0 auto;
+    background: #0E7C86;
 }
 
 #third_title {
@@ -88,7 +95,19 @@ header {
 }
 #third_talent-reels{
     grid-row:2/3;
-    grid-column: 2/3
+    grid-column: 2/3;
+    border: black 2px solid;
+    text-align: center;
+    background: #ffffff;
+}
+
+#third_Training-Casting{
+    grid-row: 2/3;
+    grid-column: 4/5;
+    border: black 2px solid;
+    text-align: center;
+    background: #ffffff;
+    
 }
 
 
