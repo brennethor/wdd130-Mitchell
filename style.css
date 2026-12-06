@@ -14,7 +14,9 @@ body {
 
 
 
-
+nav.hover{
+    color: #D98A2B;
+}
 
 
 
@@ -97,7 +99,7 @@ nav {
 #third_section{
     display: grid;
     align-content: center;
-    grid-template-rows: .5fr 1fr;
+    grid-template-rows: .5fr 1fr .5fr;
     grid-template-columns: 1fr 3fr .5fr 3fr 1fr;
     margin: 0 auto;
     background: #0E7C86;
@@ -129,5 +131,10 @@ nav {
 footer {
 
     background-color:#0B1D3A;
+    color: #D98A2B;
+}
+
+h1, h2, h3, h4, h5, h6,
+nav a {
     color: #D98A2B;
 }
