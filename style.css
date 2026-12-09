@@ -15,8 +15,8 @@ body {
 
 
 
-nav.hover{
-    color: #D98A2B;
+nav a:hover, footer a:hover{
+    color: gold;
 }
 
 
@@ -136,6 +136,11 @@ footer {
 }
 
 h1, h2, h3, h4, h5, h6,
-nav a {
+nav a, footer a {
+    
     color: #D98A2B;
+}
+
+footer a{
+    float: right;
 }
